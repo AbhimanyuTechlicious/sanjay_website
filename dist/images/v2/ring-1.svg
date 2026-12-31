@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="227.817" height="227.817" viewBox="0 0 227.817 227.817" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Ellipse 2" filter="url(#filter0_f_0_7)">
+<circle cx="113.908" cy="113.908" r="79.545" fill="url(#paint0_linear_0_7)" fill-opacity="0.8"/>
+<circle cx="113.908" cy="113.908" r="80.8177" stroke-width="2.54544" stroke="url(#paint1_linear_0_7)" stroke-opacity="0.4"/>
+</g>
+<defs>
+<filter id="filter0_f_0_7" x="7.15256e-07" y="7.15256e-07" width="227.817" height="227.817" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="15.909" result="effect1_foregroundBlur_0_7"/>
+</filter>
+<linearGradient id="paint0_linear_0_7" x1="113.908" y1="34.3634" x2="113.908" y2="193.453" gradientUnits="userSpaceOnUse">
+<stop stop-color="#08ADFF"/>
+<stop offset="1" stop-color="#911EFF"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_7" x1="77.9541" y1="39.1361" x2="148.908" y2="185.499" gradientUnits="userSpaceOnUse">
+<stop stop-color="#017CDE"/>
+<stop offset="0.5" stop-color="#00FFFB"/>
+<stop offset="1" stop-color="#701AE8"/>
+</linearGradient>
+</defs>
+</svg>
