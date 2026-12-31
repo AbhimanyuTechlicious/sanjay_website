@@ -29,7 +29,7 @@ Get the SAS tokens:
 
 Install AzCopy, then run in the terminal:
 
-azcopy copy "https://sanjaysportfolio.blob.core.windows.net/video1?OLD_SAS" "https://NEW_STORAGE_NAME.blob.core.windows.net/?NEW_SAS" --recursive
+azcopy copy "https://sanjaysonistorage.blob.core.windows.net/video1?OLD_SAS" "https://NEW_STORAGE_NAME.blob.core.windows.net/?NEW_SAS" --recursive
 
 Check: this link should play in the browser
 https://NEW_STORAGE_NAME.blob.core.windows.net/video1/Highlight.mp4
@@ -38,7 +38,7 @@ https://NEW_STORAGE_NAME.blob.core.windows.net/video1/Highlight.mp4
 3. CHANGE THE VIDEO LINKS IN CODE
 
 FIND:
-sanjaysportfolio.blob.core.windows.net
+sanjaysonistorage.blob.core.windows.net
 
 REPLACE WITH:
 NEW_STORAGE_NAME.blob.core.windows.net

@@ -13,8 +13,8 @@ dist/
 
 ## Videos
 The two About videos aren't in this folder. They play from online links set in `dist/index.html`:
-- About → Highlights tab: `src="https://sanjaysportfolio.blob.core.windows.net/video1/Highlight.mp4"`
-- About → Year tabs: `src="https://sanjaysportfolio.blob.core.windows.net/video1/Collage_Long_video.mp4"`
+- About → Highlights tab: `src="https://sanjaysonistorage.blob.core.windows.net/video1/Highlight.mp4"`
+- About → Year tabs: `src="https://sanjaysonistorage.blob.core.windows.net/video1/Collage_Long_video.mp4"`
 - Demos → Industry tabs: `src="media/industry-v7/Industry_Video_V7.mp4"` (this one is in the site folder, `dist/media/industry-v7/`; a 720p MP4 that every browser plays, no separate streaming files; nothing on Blob)
 - Journey page → Demos: eight parts in `dist/media/journey/` (`part-1.webm` is Retail, the others are named after their part). `data-start`/`data-end` on each card give the same part in the Industry video, for browsers without WebM.
 
